@@ -3,10 +3,10 @@
               auth="Container"
               type="javax.sql.DataSource"
               driverClassName="org.postgresql.Driver"
-              url="jdbc:postgresql://localhost:5432/JDBC-Database"
-              username="postgres"
-              password="luan123456"
-              maxTotal="20"
-              maxIdle="10"
-              maxWaitMillis="-1" />
+              url="jdbc:postgresql://ep-odd-paper-bik1769o-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&amp;channel_binding=require"
+              username="neondb_owner"
+              password="npg_27VwYuzqrcnT"
+              maxTotal="10"
+              maxIdle="5"
+              maxWaitMillis="10000" />
 </Context>
